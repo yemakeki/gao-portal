@@ -1,0 +1,4 @@
+# Local build artifacts and any future form log (Vercel filesystem is read-only)
+.vercel/
+data/requests.jsonl
+*.log

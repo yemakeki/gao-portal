@@ -17,6 +17,22 @@ With XAMPP PHP on Windows:
 Then open `http://127.0.0.1:8080`. Any PHP 8+ CLI works the same way.
 For live hosting, point the web server document root at the `public/` folder.
 
+## Deploy on Vercel
+
+`api/index.php` is the entry router; `vercel.json` uses the community
+`vercel-php@0.9.0` runtime (PHP 8.5) and routes `/assets/*` straight to
+`public/assets/*` as static files. Everything else renders `public/index.php`.
+
+- Push this folder to GitHub and import the repo in Vercel (Framework Preset:
+  **Other**, Root Directory: project root, Build Command and Output Directory:
+  leave blank). Vercel picks up `vercel.json` automatically.
+- Vercel's filesystem is read-only/ephemeral, so do not write to `data/` there.
+  There is currently no form on the site, so nothing writes to disk. If a form is
+  added later, use a free form endpoint such as **Formspree** or **Resend** (via a
+  server-side fetch with an environment variable) instead of `requests.jsonl`.
+- `vercel-php` is a community runtime, not an official Vercel runtime; Vercel's
+  own recommendation for new PHP projects is a Docker/FrankenPHP container.
+
 ## Edit content (volunteers)
 
 - `config.php` — church name, address, phone, email, social links.
