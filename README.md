@@ -39,9 +39,10 @@ For live hosting, point the web server document root at the `public/` folder.
 - `data/site.php` — hero text, scripture quote, mission, vision.
 - `data/services.php` — weekly service times shown in two places.
 - `data/livestreams.php` — live link and past recordings.
-- `data/directory.php` — 12 pastoral staff frame cards (photo on front, role
-  description on flip, name and role title below); add `board_url` here when the
-  church board page is ready.
+- `data/directory.php` — 12 pastoral staff cards plus 8 Associate Elders and 12
+  Church Board Members revealed by the "See other church board members:" toggle.
+  Each entry supports `name`, `role`, `image`, and `description`; a non-empty
+  description enables the card's flip.
 
 Each file returns a PHP array with short comments. Save the file and refresh the
 page; no publish step is needed.

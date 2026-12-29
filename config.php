@@ -5,7 +5,7 @@ return [
     'site_name'       => 'GAO Seventh-day Adventist Church',
     'short_name'      => 'GAO',
     'tagline'         => 'A family of faith, and there is room for you.',
-    'address'         => '119 Batasan Rd, Quezon City, 1121 Metro Manila', // Replace with the real address.
+    'address'         => '119 IBP Rd., Brgy. Commonwealth, Q.C.',
     'phone'           => '[Phone Number]',
     'email'           => '[church@example.org]',   // Replace with the church email.
     'office_hours'    => '[Office Hours]',

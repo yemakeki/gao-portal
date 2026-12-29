@@ -11,8 +11,8 @@ return [
         'next_service' => 'This Sabbath · 8:30 AM · In person and online',
     ],
     'scripture' => [
-        'quote'     => 'Come to Me, all you who labor and are heavy laden, and I will give you rest.',
-        'reference' => 'Matthew 11:28, NKJV',
+        'quote'     => 'Remember the Sabbath day, to keep it holy.',
+        'reference' => 'Exodus 20:8 NKJV',
     ],
     'mission' => [
         'title' => 'Our mission',

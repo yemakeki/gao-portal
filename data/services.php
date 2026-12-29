@@ -3,10 +3,10 @@
 return [
     [
         'day'     => 'Sabbath',
-        'time'    => '8:30 AM',
+        'time'    => '8:15 AM',
         'label'   => 'Sabbath School',
         'details' => 'Small-group Bible study, fellowship, outreach, and mission.',
-        'until'   => 'until 10:15 AM',
+        'until'   => 'until 10:30 AM',
     ],
     [
         'day'     => 'Sabbath',
@@ -17,10 +17,10 @@ return [
     ],
     [
         'day'     => 'Sabbath',
-        'time'    => '2:00 PM',
+        'time'    => '1:30 PM',
         'label'   => 'AY Service',
         'details' => 'Adventist Youth program for worship, fellowship, and spiritual growth.',
-        'until'   => 'until 4:30 PM',
+        'until'   => 'until 4:00 PM',
     ],
     [
         'day'     => 'Wednesday',

@@ -18,8 +18,8 @@
     });
   }
 
-  // Frame cards flip on tap or keyboard (hover is handled in CSS).
-  document.querySelectorAll('.frame-card').forEach(function (card) {
+  // Frame cards with a description flip on tap or keyboard (hover is handled in CSS).
+  document.querySelectorAll('.frame-card[role="button"]').forEach(function (card) {
     function flip() {
       var flipped = card.classList.toggle('is-flipped');
       card.setAttribute('aria-pressed', String(flipped));
@@ -32,6 +32,36 @@
       }
     });
   });
+
+  // Expand or collapse the other church board members.
+  var boardToggle = document.getElementById('board-toggle');
+  var boardExtra = document.getElementById('other-members');
+  if (boardToggle && boardExtra) {
+    var openLabel = boardToggle.getAttribute('data-label-open') || 'See other church board members:';
+    var closeLabel = boardToggle.getAttribute('data-label-close') || 'Hide church board members';
+    var labelNode = boardToggle.querySelector('.board-toggle-label');
+    var closeTimer = null;
+
+    boardToggle.addEventListener('click', function () {
+      var willOpen = boardToggle.getAttribute('aria-expanded') !== 'true';
+      boardToggle.setAttribute('aria-expanded', String(willOpen));
+      if (labelNode) { labelNode.textContent = willOpen ? closeLabel : openLabel; }
+
+      if (willOpen) {
+        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+        boardExtra.hidden = false;
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { boardExtra.classList.add('is-open'); });
+        });
+      } else {
+        boardExtra.classList.remove('is-open');
+        closeTimer = setTimeout(function () {
+          if (boardToggle.getAttribute('aria-expanded') === 'false') { boardExtra.hidden = true; }
+          closeTimer = null;
+        }, 620);
+      }
+    });
+  }
 
   // One press of the sun/moon button switches light and dark mode.
   var root = document.documentElement;
