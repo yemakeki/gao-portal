@@ -7,7 +7,7 @@
 
   <div class="container editorial-split">
     <div class="col-lead">
-      <p class="eyebrow">02 / Who we are</p>
+      <p class="eyebrow">01 / Who we are</p>
       <h2 id="about-title">A place to<br>belong and grow</h2>
       <blockquote class="pull-quote">
         <p>“<?= e($site['scripture']['quote'] ?? '') ?>”</p>

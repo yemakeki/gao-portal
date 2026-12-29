@@ -2,7 +2,7 @@
 <section class="section section-page" id="visit" aria-labelledby="visit-title">
   <div class="container split">
     <div class="split-aside">
-      <p class="eyebrow">01 / Plan your visit</p>
+      <p class="eyebrow">03 / Plan your visit</p>
       <h2 id="visit-title">Worship<br>with us</h2>
       <p class="body-copy"><?= e($config['address']) ?> · <?= e($config['service_summary']) ?></p>
       <?php if ($directions = safe_url($config['directions_url'] ?? '')): ?>

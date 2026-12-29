@@ -14,7 +14,7 @@
         <a class="editorial-link editorial-link-light" href="<?= $live ?>" target="_blank" rel="noopener">Watch live <span aria-hidden="true">→</span></a>
       <?php else: ?>
         <p class="body-light">Our livestream link will appear here once it is ready.</p>
-        <a class="editorial-link editorial-link-light" href="<?= e(mailto_link($config['email'], 'Livestream link')) ?>">Ask for the link <span aria-hidden="true">→</span></a>
+        <a class="editorial-link editorial-link-light" href="https://www.facebook.com/gao.sda.org" target="_blank" rel="noopener">Ask for the link <span aria-hidden="true">→</span></a>
       <?php endif; ?>
 
       <?php if (!empty($streams['recent'])): ?>

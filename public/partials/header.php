@@ -10,10 +10,10 @@
     </a>
 
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#ministries">Ministries</a>
       <a href="#visit">Visit</a>
       <a href="#watch">Watch</a>
-      <a href="#ministries">Ministries</a>
-      <a href="#about">About</a>
     </nav>
 
     <div class="header-actions">

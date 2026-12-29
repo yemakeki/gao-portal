@@ -18,9 +18,9 @@ require __DIR__ . '/partials/head.php';
 <main id="main">
     <?php
     require __DIR__ . '/partials/hero.php';
-    require __DIR__ . '/partials/schedule.php';
     require __DIR__ . '/partials/mission_vision.php';
     require __DIR__ . '/partials/directory.php';
+    require __DIR__ . '/partials/schedule.php';
     require __DIR__ . '/partials/livestreams.php';
     ?>
 </main>

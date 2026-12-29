@@ -62,7 +62,7 @@ return [
     'associate_elders' => [
         ['name' => 'Atty. Asher Cajucom', 'role' => '', 'image' => 'assets/images/church board members/Asher Cajucom.png',
          'description' => 'Serves as an associate elder, supporting spiritual leadership, pastoral care, and the oversight of the church family.'],
-        ['name' => 'Sonny Domanias', 'role' => '', 'image' => 'assets/images/church board members/Sonny Domanais.png',
+        ['name' => 'Sonny Domanais', 'role' => '', 'image' => 'assets/images/church board members/Sonny Domanais.png',
          'description' => 'Serves as an associate elder, helping shepherd members and assist in worship, visitation, and church service.'],
         ['name' => 'Jezreel Custodio', 'role' => '', 'image' => 'assets/images/church board members/Jezreel Custodio.png',
          'description' => 'Serves as an associate elder, supporting prayer, visitation, and the spiritual care of members.'],
@@ -94,7 +94,7 @@ return [
          'description' => 'Leads the Adventist Men’s ministry in fellowship, service, and spiritual growth.'],
         ['name' => 'Magdalina Carayo', 'role' => 'Dorcas', 'image' => 'assets/images/church board members/Magdalina Carayo.png',
          'description' => 'Supports the Dorcas ministry in compassionate care, benevolence, and service to families.'],
-        ['name' => 'Elsie Domanias', 'role' => "Women's Ministry", 'image' => 'assets/images/church board members/Elsie Domanais.png',
+        ['name' => 'Elsie Domanais', 'role' => "Women's Ministry", 'image' => 'assets/images/church board members/Elsie Domanais.png',
          'description' => 'Nurtures women through fellowship, prayer, encouragement, and service.'],
         ['name' => 'Cyreli Geniblazo', 'role' => 'Health', 'image' => 'assets/images/church board members/Cyreli Geniblazo.png',
          'description' => 'Promotes health education, wellness, and caring support for the church family.'],

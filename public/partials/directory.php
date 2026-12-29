@@ -13,7 +13,7 @@ $render_cards = function (array $members): void {
         ?>
         <article class="staff-member">
           <?php if ($desc !== ''): // Cards with a description flip on hover/tap. ?>
-            <div class="frame-card" tabindex="0" role="button" aria-pressed="false" aria-label="<?= e($name) ?> — tap or hover to read the role description">
+            <div class="frame-card" tabindex="0" role="button" aria-pressed="false" aria-label="<?= e($name) ?> — tap to show the role description">
               <div class="frame-inner">
                 <div class="frame-face frame-front">
                   <?php if ($photo): ?>
@@ -54,7 +54,7 @@ $render_cards = function (array $members): void {
 <section class="section section-page" id="ministries" aria-labelledby="directory-title">
   <div class="container">
     <div class="section-top">
-      <p class="eyebrow">03 / Our people</p>
+      <p class="eyebrow">02 / Our people</p>
       <h2 id="directory-title">Pastoral Staff</h2>
       <p class="body-copy">The people who shepherd, teach, and care for our church family.</p>
     </div>

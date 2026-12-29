@@ -20,9 +20,13 @@
 
   // Frame cards with a description flip on tap or keyboard (hover is handled in CSS).
   document.querySelectorAll('.frame-card[role="button"]').forEach(function (card) {
+    var name = card.getAttribute('aria-label') || 'Card';
     function flip() {
       var flipped = card.classList.toggle('is-flipped');
       card.setAttribute('aria-pressed', String(flipped));
+      card.setAttribute('aria-label', flipped
+        ? name.replace(/ — tap to .+$/, '') + ' — tap to show the portrait'
+        : name.replace(/ — tap to .+$/, '') + ' — tap to show the role description');
     }
     card.addEventListener('click', flip);
     card.addEventListener('keydown', function (event) {
